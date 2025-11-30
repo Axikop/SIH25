@@ -1,0 +1,13 @@
+{
+    "go.useLanguageServer": true,
+    "go.lintOnSave": "package",
+    "go.vetOnSave": "package",
+    "go.toolsEnvVars": {
+        "GOOS": "windows", 
+        "GOARCH": "amd64"
+    },
+    "gopls": {
+        "build.directoryFilters": ["-internal/platform"],
+        "ui.semanticTokens": true
+    }
+}
